@@ -16,6 +16,8 @@ window.CHAPITRES["seconde-ensembles"] = {
   accroche: "Entiers, décimaux, rationnels et réels, droite graduée, arrondis, puis intervalles et valeur absolue : le vocabulaire de base pour toute l'année.",
 
   playlist: "https://www.youtube.com/playlist?list=PLF-TiSGzlo20", // playlist « Secondes : nombres réels et intervalles »
+  // Le temple du chapitre dans le jeu Les Salles, intégré à l'onglet Cours (les-salles/chapitres/seconde-ensembles.js)
+  jeu: "seconde-ensembles",
   drive: "",
   pdfs: [
     { titre: "Cours d'Yvan Monka : nombres réels, chapitre 1 (ensembles de nombres) (PDF)", url: "https://www.maths-et-tiques.fr/telech/19NombresReels1M.pdf" },

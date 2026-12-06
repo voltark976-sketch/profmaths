@@ -14,6 +14,8 @@ const katex = require(path.join(racine, "assets/katex/katex.min.js"));
 const style = { setProperty() {} };
 const ctx = { window: {}, document: { documentElement: { style }, getElementById: () => null }, Math, console };
 ctx.window = ctx;
+const outils = path.join(racine, "les-salles/chapitres/outils.js");
+if (fs.existsSync(outils)) vm.runInNewContext(fs.readFileSync(outils, "utf8"), ctx);
 vm.runInNewContext(fs.readFileSync(path.join(racine, "les-salles/chapitres", id + ".js"), "utf8"), ctx);
 const { GEN, problemeBoss, LECONS } = ctx.SALLES_GEN;
 let erreurs = 0;

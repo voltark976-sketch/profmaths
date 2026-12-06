@@ -4,7 +4,8 @@
 //  Adresse : les-salles/chapitre.html?c=premiere-suites
 //  Ce petit fichier lit le chapitre demandé, puis charge dans l'ordre :
 //    1. KaTeX (les formules) ;
-//    2. le fichier du chapitre, chapitres/<id>.js (salles, leçons, exercices) ;
+//    2. les outils communs (chapitres/outils.js : plans des salles, petits
+//       calculs), puis le fichier du chapitre, chapitres/<id>.js ;
 //    3. le moteur du jeu, le même que pour la version Seconde.
 //  Le gros fichier niveaux/niveaux.js (toutes les salles de Seconde)
 //  n'est pas chargé : seul le chapitre demandé arrive sur le téléphone.
@@ -14,7 +15,7 @@
 // =====================================================================
 (function () {
   var VERSION = "202611210755";   // à changer à chaque mise en ligne d'un fichier du jeu
-  var CHAPITRES_DISPONIBLES = ["premiere-suites"];
+  var CHAPITRES_DISPONIBLES = ["premiere-suites", "seconde-ensembles", "premiere-second-degre"];
 
   var m = /[?&]c=([a-z0-9-]+)/.exec(window.location.search);
   var id = m ? m[1] : "";
@@ -27,7 +28,7 @@
 
   var fichiers = [
     "../assets/katex/katex.min.js",
-    "chapitres/" + id + ".js",
+    "chapitres/outils.js", "chapitres/" + id + ".js",
     "niveaux/parures.js", "niveaux/rangs.js",
     "js/sauvegarde.js", "js/moteur.js", "js/decor.js",
     "js/ambiances1.js", "js/ambiances2.js", "js/ambiances3.js",

@@ -902,7 +902,7 @@
     var r = Moteur.proposerReponse(etat, steleOuverte, el.steleReponse.value);
 
     if (r.valeur === null) {
-      el.steleRetour.textContent = "Écrivez un nombre, par exemple 8, 2,5 ou 7/3.";
+      el.steleRetour.textContent = "Écris un nombre, par exemple 8, 2,5 ou 7/3.";
       el.steleRetour.className = "retour faux";
       return;
     }
@@ -952,7 +952,7 @@
       figureEnAttente = steleOuverte;
       el.steleRetour.textContent = "Juste ! Les ailes d'Hermès s'éveillent." + (xpH ? " Talos gagne " + xpH + " XP." : "") +
         (rangH.rangMonte ? " Nouveau rang : " + rangH.rang.titre + " !" : "") +
-        " Fermez la stèle : Talos s'élance (" + (stele.nomFigure || "salto").toLowerCase() + "). Ensuite, la touche E devant la stèle ou sur le cercle ailé refait la figure, à l'aller comme au retour.";
+        " Ferme la stèle : Talos s'élance (" + (stele.nomFigure || "salto").toLowerCase() + "). Ensuite, la touche E devant la stèle ou sur le cercle ailé refait la figure, à l'aller comme au retour.";
       el.steleRetour.className = "retour juste";
       el.steleExplication.hidden = !ex.explication;
       el.steleIndice.hidden = true;
@@ -980,8 +980,8 @@
       var debut = !areneOuverte ? "Juste !" : (stele.boss ? "Juste ! Le boss est changé en pierre, et sa stèle s'allume." :
                   (stele.bonus ? "Juste ! Les oiseaux de bronze sont changés en pierre, et la stèle d'or s'allume." :
                   "Juste ! Le gardien est changé en pierre, et sa stèle s'allume."));
-      var texteSceau = !nouveauSceau ? debut + " (Le sceau de cette stèle était déjà à vous.)"
-        : debut + (stele.bonus ? " Vous gagnez un sceau d'or." : " Vous gagnez un sceau de pierre.");
+      var texteSceau = !nouveauSceau ? debut + " (Le sceau de cette stèle était déjà à toi.)"
+        : debut + (stele.bonus ? " Tu gagnes un sceau d'or." : " Tu gagnes un sceau de pierre.");
       var texteXP = gain && gain.xp ? " Talos gagne " + gain.xp + " XP." : "";
       var texteRang = gain && gain.rangMonte ? " Nouveau rang : " + gain.rang.titre + " !" : "";
       el.steleRetour.textContent = texteSceau + texteXP + texteRang + effet;
@@ -1005,7 +1005,7 @@
     var texte = "Ce n'est pas la bonne réponse.";
     var iErreur = steleOuverte;
     if (ex.effet === "passerelle" && !stele.bonus) {
-      texte += " Une passerelle de " + Math.round(r.valeur) + " case(s) ne relierait pas les deux bords : fermez la stèle pour la voir.";
+      texte += " Une passerelle de " + Math.round(r.valeur) + " case(s) ne relierait pas les deux bords : ferme la stèle pour la voir.";
     }
     if (areneOuverte) {
       // Le gardien frappe : Talos perd un cœur
@@ -1335,7 +1335,7 @@
       el.parures.hidden = true;
       entrerDans(0);
     } else {
-      boutonEffacer.textContent = "Cliquez encore pour confirmer";
+      boutonEffacer.textContent = "Clique encore pour confirmer";
       attenteConfirmation = setTimeout(function () {
         attenteConfirmation = null;
         boutonEffacer.textContent = "Effacer la progression";

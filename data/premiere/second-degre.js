@@ -17,6 +17,8 @@ window.CHAPITRES["premiere-second-degre"] = {
   accroche: "Une parabole qui coupe l'axe en deux racines : les lire, étudier le signe, factoriser sans calcul et retrouver la fonction, du jardin créole à son allée.",
 
   playlist: "https://www.youtube.com/playlist?list=PLNiZpXHauJZw",
+  // Le temple du chapitre dans le jeu Les Salles, intégré à l'onglet Cours (les-salles/chapitres/premiere-second-degre.js)
+  jeu: "premiere-second-degre",
   drive: "https://drive.google.com/drive/folders/1Jw7zQe-wQDLffgycdEJuUw56iU26NGsM",
   pdfs: [
     {

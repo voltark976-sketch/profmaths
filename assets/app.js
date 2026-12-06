@@ -774,7 +774,9 @@
     facile: { nom: "Facile", public: "primaire et collège", dossier: "les-salles-ecole" },
     moyen: { nom: "Moyen", public: "lycée", dossier: "les-salles" },
     // Un temple pour un seul chapitre (les-salles/chapitre.html?c=…, données dans les-salles/chapitres/<id>.js)
-    "premiere-suites": { nom: "Suites numériques", public: "Première spécialité, chapitre 1", page: "les-salles/chapitre.html?c=premiere-suites", chapitre: "premiere-suites" }
+    "premiere-suites": { nom: "Suites numériques", public: "Première spécialité, chapitre 1", page: "les-salles/chapitre.html?c=premiere-suites", chapitre: "premiere-suites" },
+    "premiere-second-degre": { nom: "Second degré 1 : forme factorisée", public: "Première spécialité, chapitre 2", page: "les-salles/chapitre.html?c=premiere-second-degre", chapitre: "premiere-second-degre" },
+    "seconde-ensembles": { nom: "Ensembles de nombres et intervalles", public: "Seconde, chapitre 1", page: "les-salles/chapitre.html?c=seconde-ensembles", chapitre: "seconde-ensembles" }
   };
   function pageJeu(version) {
     document.title = "Les Salles · ProfMaths";
